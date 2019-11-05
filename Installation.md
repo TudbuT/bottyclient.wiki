@@ -7,3 +7,5 @@ Installation:
 * Go into a Web-Browser that supports JavaScript (like Chrome)
 * Go to 'http://localhost:4000'
 * Have fun being your DiscordBot
+
+If on Linux, you will see some errors. Ignore them, thy're not my fault and caused by the API I'm using for voice connections. I could use another one, but sadly, the one I'm using is the fastest so I don't want to change.
