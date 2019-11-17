@@ -5,4 +5,4 @@ Just run `git reset --hard` to force-update your database. However, you still ne
 
 If the file exists, just use `bash fix.sh`
 
-If this doesn't work, run the following command: `cd .. && rm -r -f bottyclient/ && git clone https://github.com/TudbuT/bottyclient.git`
+If this doesn't work, run the following command: `cd .. && rm -rf bottyclient/ && git clone https://github.com/TudbuT/bottyclient.git`
