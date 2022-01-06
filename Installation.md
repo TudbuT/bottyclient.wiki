@@ -6,9 +6,9 @@ Installation:
 * If on Linux, run `curl https://raw.githubusercontent.com/TudbuT/dlbc/main/linux>inst; bash inst`
 * If on Android, run `curl https://raw.githubusercontent.com/TudbuT/dlbc/main/android>inst; bash inst`
 * If on Windows:
-  * Download https://github.com/TudbuT/bottyclient/archive/windows.zip
+  * Download https://github.com/TudbuT/bottyclient/archive/master.zip
   * Extract that
-  * Open run.bat
+  * Open windows.bat
 * Go into a Web-Browser that supports JavaScript (like Chrome)
 * Go to 'http://localhost:4000'
 * Have fun being your DiscordBot
